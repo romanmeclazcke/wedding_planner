@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: wedding-planner
+Version: 0.1.0
+Summary: wedding planner agents and tools
+Requires-Python: <3.14,>=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: langchain>=1.2.8
+Requires-Dist: langchain-openai>=1.1.7
+Requires-Dist: langchain-mcp-adapters>=0.1.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: tavily-python>=0.7.0
+
+
+
+Agents and tools for the wedding planner project.
