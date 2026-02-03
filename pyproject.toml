@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wedding-planner"
+version = "0.1.0"
+description = "wedding planner agents and tools"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "langchain>=1.2.8",
+  "langchain-openai>=1.1.7",
+  "langchain-mcp-adapters>=0.1.0",
+  "python-dotenv>=1.0.0",
+  "tavily-python>=0.7.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
