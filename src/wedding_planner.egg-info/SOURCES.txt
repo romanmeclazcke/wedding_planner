@@ -1,6 +1,7 @@
 README.md
 pyproject.toml
 src/wedding_planner/__init__.py
+src/wedding_planner/state.py
 src/wedding_planner.egg-info/PKG-INFO
 src/wedding_planner.egg-info/SOURCES.txt
 src/wedding_planner.egg-info/dependency_links.txt
@@ -13,7 +14,10 @@ src/wedding_planner/agents/sub_agents/fligths_agent.py
 src/wedding_planner/agents/sub_agents/playlist_agent.py
 src/wedding_planner/agents/sub_agents/venue_agent.py
 src/wedding_planner/agents_conectors/__init__.py
+src/wedding_planner/agents_conectors/agent_connectors.py
 src/wedding_planner/mcp/__init__.py
 src/wedding_planner/mcp/mcp_travel.py
+src/wedding_planner/states/wedding_state.py
 src/wedding_planner/tools/__init__.py
+src/wedding_planner/tools/query_playlist.py
 src/wedding_planner/tools/web_search.py

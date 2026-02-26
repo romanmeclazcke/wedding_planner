@@ -16,10 +16,3 @@ agent = create_agent(
         "You help users find and book flights based on their preferences and requirements."
     ),
 )
-
-
-response = agent.invoke(
-    {"messages": [{"role": "user", "content": "Find me a flight from Buenos Aires, Argentina to New Yourk next month."}]}
-)
-
-print(response)

@@ -10,6 +10,4 @@ Requires-Dist: langchain-mcp-adapters>=0.1.0
 Requires-Dist: python-dotenv>=1.0.0
 Requires-Dist: tavily-python>=0.7.0
 
-
-
 Agents and tools for the wedding planner project.
